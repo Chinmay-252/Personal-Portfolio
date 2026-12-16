@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="logo" href="index.html">MyPortfolio<span>.</span></a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="container page-content">
+
+    <p class="eyebrow">LET'S CONNECT</p>
+
+    <h1 class="page-title">
+        Contact <span class="accent">Me</span>
+    </h1>
+
+    <p class="section-lead">
+        Have a question? Send me a message using this form.
+    </p>
+
+    <section class="contact-layout">
+
+        <div class="contact-details content-card">
+            <h2>Contact Information</h2>
+
+            <p><strong>Email:</strong> chinmaydas52@gmail.com</p>
+            <p><strong>Phone:</strong> 017xxxxxxxx</p>
+
+            <p><strong>Location:</strong> Sylhet, Bangladesh</p>
+
+            <p>I would be happy to hear from you.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <!-- Name -->
+            <label for="name">Name</label>
+
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <!-- Email -->
+            <label for="email">Email Address</label>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <!-- Message -->
+            <label for="message">Message or Feedback</label>
+
+            <textarea id="message"
+                      name="message"
+                      rows="5"
+                      placeholder="Write your message..."
+                      required></textarea>
+
+            <!-- Checkboxes -->
+            <fieldset>
+
+                <legend>Select Your Interests</legend>
+
+                <label class="choice">
+                    <input type="checkbox"
+                           name="interest"
+                           value="Web Design">
+                    Web Design
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox"
+                           name="interest"
+                           value="Programming">
+                    Programming
+                </label>
+
+                <label class="choice">
+                    <input type="checkbox"
+                           name="interest"
+                           value="Database">
+                    Database
+                </label>
+
+            </fieldset>
+
+            <!-- Radio Buttons -->
+            <fieldset>
+
+                <legend>Preferred Contact Method</legend>
+
+                <label class="choice">
+                    <input type="radio"
+                           name="contactMethod"
+                           value="Email"
+                           required>
+                    Email
+                </label>
+
+                <label class="choice">
+                    <input type="radio"
+                           name="contactMethod"
+                           value="Phone">
+                    Phone
+                </label>
+
+            </fieldset>
+
+            <!-- Dropdown -->
+            <label for="department">
+                Department / Course
+            </label>
+
+            <select id="department"
+                    name="department"
+                    required>
+
+                <option value="">-- Select one --</option>
+
+                <option value="CSE">
+                    Computer Science and Engineering
+                </option>
+
+                <option value="EEE">
+                    Electrical and Electronic Engineering
+                </option>
+
+                <option value="BBA">
+                    Business Administration
+                </option>
+
+                <option value="English">Department of English</option>
+
+                <option value="Other">Other</option>
+
+            </select>
+
+            <!-- Buttons -->
+            <div class="form-buttons">
+
+                <button class="btn" type="submit">
+                    Submit
+                </button>
+
+                <button class="btn btn-outline" type="reset">
+                    Reset
+                </button>
+
+                <button class="btn btn-alert"
+                        type="button"
+                        id="alertButton">
+                    Alert
+                </button>
+
+            </div>
+
+            <p class="small-note">
+                This is a demonstration form. It does not send
+                information to a server.
+            </p>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Chinmay Das Saibik. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
