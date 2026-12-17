@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -38,72 +39,54 @@
 
             <p><strong>Email:</strong> chinmaydas52@gmail.com</p>
             <p><strong>Phone:</strong> 017xxxxxxxx</p>
-
             <p><strong>Location:</strong> Sylhet, Bangladesh</p>
 
             <p>I would be happy to hear from you.</p>
         </div>
 
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" action="contact.html" method="get">
 
-            <!-- Name -->
             <label for="name">Name</label>
-
             <input type="text"
                    id="name"
                    name="name"
                    placeholder="Enter your name"
                    required>
 
-            <!-- Email -->
             <label for="email">Email Address</label>
-
             <input type="email"
                    id="email"
                    name="email"
                    placeholder="Enter your email"
                    required>
 
-            <!-- Message -->
             <label for="message">Message or Feedback</label>
-
             <textarea id="message"
                       name="message"
                       rows="5"
                       placeholder="Write your message..."
                       required></textarea>
 
-            <!-- Checkboxes -->
             <fieldset>
-
                 <legend>Select Your Interests</legend>
 
                 <label class="choice">
-                    <input type="checkbox"
-                           name="interest"
-                           value="Web Design">
+                    <input type="checkbox" name="interest" value="Web Design">
                     Web Design
                 </label>
 
                 <label class="choice">
-                    <input type="checkbox"
-                           name="interest"
-                           value="Programming">
+                    <input type="checkbox" name="interest" value="Programming">
                     Programming
                 </label>
 
                 <label class="choice">
-                    <input type="checkbox"
-                           name="interest"
-                           value="Database">
+                    <input type="checkbox" name="interest" value="Database">
                     Database
                 </label>
-
             </fieldset>
 
-            <!-- Radio Buttons -->
             <fieldset>
-
                 <legend>Preferred Contact Method</legend>
 
                 <label class="choice">
@@ -120,55 +103,51 @@
                            value="Phone">
                     Phone
                 </label>
-
             </fieldset>
 
-            <!-- Dropdown -->
-            <label for="department">
-                Department / Course
-            </label>
+            <label for="department">Department / Course</label>
 
-            <select id="department"
-                    name="department"
-                    required>
-
+            <select id="department" name="department" required>
                 <option value="">-- Select one --</option>
-
-                <option value="CSE">
-                    Computer Science and Engineering
-                </option>
-
-                <option value="EEE">
-                    Electrical and Electronic Engineering
-                </option>
-
-                <option value="BBA">
-                    Business Administration
-                </option>
-
+                <option value="CSE">Computer Science and Engineering</option>
+                <option value="EEE">Electrical and Electronic Engineering</option>
+                <option value="BBA">Business Administration</option>
                 <option value="English">Department of English</option>
-
                 <option value="Other">Other</option>
-
             </select>
 
-            <!-- Buttons -->
             <div class="form-buttons">
 
-                <button class="btn" type="submit">
+                <label for="submit-alert" class="btn">
                     Submit
-                </button>
+                </label>
 
                 <button class="btn btn-outline" type="reset">
                     Reset
                 </button>
 
-                <button class="btn btn-alert"
-                        type="button"
-                        id="alertButton">
+                <label for="alert" class="btn btn-alert">
                     Alert
-                </button>
+                </label>
 
+            </div>
+
+            <!-- Submit Message Popup -->
+
+            <input type="checkbox" id="submit-alert" class="alert-toggle">
+
+            <div class="simple-popup">
+                <p>Message Submitted Successfully!</p>
+                <label for="submit-alert" class="btn">OK</label>
+            </div>
+
+            <!-- Alert Message Popup -->
+
+            <input type="checkbox" id="alert" class="alert-toggle">
+
+            <div class="simple-popup">
+                <p>Thank you for visiting my portfolio!</p>
+                <label for="alert" class="btn">OK</label>
             </div>
 
             <p class="small-note">
@@ -183,10 +162,8 @@
 </main>
 
 <footer>
-    <p>© <span id="year"></span> Chinmay Das Saibik. All rights reserved.</p>
+    <p>© 2026 Chinmay Das Saibik. All rights reserved.</p>
 </footer>
-
-<script src="script.js"></script>
 
 </body>
 </html>

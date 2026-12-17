@@ -1,3 +1,4 @@
+
 :root {
     --navy: #14213d;
     --blue: #2563eb;
@@ -21,10 +22,11 @@ body {
     margin: 0;
     background: #f8fafc;
     color: var(--text);
-    font-family: 'DM Sans', Arial, sans-serif;
+    font-family: "Segoe UI", Arial, sans-serif;
     line-height: 1.7;
 }
 
+/* Header and Navigation */
 
 .site-header {
     min-height: 76px;
@@ -40,14 +42,14 @@ body {
 .logo {
     color: var(--navy);
     text-decoration: none;
-    font: 800 1.45rem 'Poppins', sans-serif;
+    font-size: 1.45rem;
+    font-weight: 800;
 }
 
 .logo span,
 .accent {
     color: var(--blue);
 }
-
 
 nav {
     display: flex;
@@ -69,12 +71,14 @@ nav a.active {
     color: var(--blue);
 }
 
+/* Common Container */
 
 .container {
     width: min(1120px, 88%);
     margin: 0 auto;
 }
 
+/* Home Page */
 
 .hero {
     min-height: 510px;
@@ -114,7 +118,6 @@ h1, h2, h3 {
     color: var(--muted);
 }
 
-
 .hero-image {
     justify-self: center;
     width: min(330px, 100%);
@@ -126,6 +129,7 @@ h1, h2, h3 {
     box-shadow: var(--shadow);
 }
 
+/* Buttons */
 
 .hero-actions {
     display: flex;
@@ -142,7 +146,9 @@ h1, h2, h3 {
     background: var(--blue);
     color: white;
     text-decoration: none;
-    font: 700 .95rem 'DM Sans', sans-serif;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: .95rem;
+    font-weight: 700;
     cursor: pointer;
 }
 
@@ -161,6 +167,7 @@ h1, h2, h3 {
     background: #e11d48;
 }
 
+/* Highlight Cards */
 
 .highlights {
     display: grid;
@@ -196,6 +203,7 @@ h1, h2, h3 {
     color: var(--muted);
 }
 
+/* About and Projects Pages */
 
 .page-content {
     padding-top: 48px;
@@ -221,6 +229,8 @@ h1, h2, h3 {
     margin-top: 0;
 }
 
+/* Education */
+
 .education-item {
     padding: 8px 0 12px;
     border-bottom: 1px solid var(--border);
@@ -235,6 +245,7 @@ h1, h2, h3 {
     font-size: 1.05rem;
 }
 
+/* Skills */
 
 .skills-list {
     display: flex;
@@ -253,6 +264,7 @@ h1, h2, h3 {
     font-weight: 600;
 }
 
+/* Table */
 
 .table-wrap {
     overflow-x: auto;
@@ -279,6 +291,7 @@ tbody tr:nth-child(even) {
     background: #f8fafc;
 }
 
+/* Projects */
 
 .project-grid {
     display: grid;
@@ -321,6 +334,7 @@ tbody tr:nth-child(even) {
     margin: 5px 5px 0 0;
 }
 
+/* Contact Page */
 
 .contact-layout {
     display: grid;
@@ -346,6 +360,7 @@ tbody tr:nth-child(even) {
     margin: 12px 0 6px;
 }
 
+/* Form Inputs */
 
 input:not([type="checkbox"]):not([type="radio"]),
 textarea,
@@ -371,6 +386,7 @@ textarea {
     resize: vertical;
 }
 
+/* Checkbox and Radio Buttons */
 
 fieldset {
     border: 1px solid var(--border);
@@ -390,6 +406,7 @@ fieldset legend {
     margin: 4px 15px 4px 0;
 }
 
+/* Contact Form Buttons */
 
 .form-buttons {
     display: flex;
@@ -398,11 +415,45 @@ fieldset legend {
     margin-top: 20px;
 }
 
+/* Simple CSS Alert Popup */
+
+.alert-toggle {
+    display: none;
+}
+
+.simple-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    z-index: 1000;
+    min-width: 280px;
+}
+
+.alert-toggle:checked + .simple-popup {
+    display: block;
+}
+
+.simple-popup p {
+    margin-bottom: 18px;
+    color: var(--navy);
+    font-weight: 600;
+}
+
+/* Small Note */
+
 .small-note {
     color: var(--muted);
     font-size: .85rem;
 }
 
+/* Footer */
 
 footer {
     text-align: center;
@@ -415,6 +466,7 @@ footer p {
     margin: 0;
 }
 
+/* Responsive Design */
 
 @media (max-width: 760px) {
 
